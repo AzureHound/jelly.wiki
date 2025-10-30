@@ -1,6 +1,6 @@
 ## First Run
 
-Run `jelly` for the first time. It automatically creates a config file at `~/.config/jelly/config`.
+`jelly` generates a config file at `~/.config/jelly/config` on first run.
 
 ## Edit Config
 
@@ -40,7 +40,3 @@ Replace with your actual Jellyfin server URL and API key.
 2. Go to **Dashboard** → **API Keys**
 3. Click **+**, add description, click **Generate**
 4. Copy the key into `api_key=`
-
-## Done
-
-Save and run `jelly` again to start!
