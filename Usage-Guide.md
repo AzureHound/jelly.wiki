@@ -1,18 +1,12 @@
-## Starting Jelly
-
-```sh
-jelly
-```
-
-## Main Menu
+### Main Menu
 
 | Option | Description |
 |--------|-------------|
-| 🍿 **Continue Watching** | Resume interrupted movies/shows from exact position |
-| 📺 **Next Up** | View next unwatched episodes in your series |
-| 🔍 **Search** | Find content across all libraries by name |
-| 📂 **Libraries** | Browse and navigate by library folder |
 | ⚙️ **Settings** | Edit configuration file |
+| 📂 **Libraries** | Browse and navigate by library folder |
+| 🔍 **Search** | Find content across all libraries by name |
+| 📺 **Next Up** | View next unwatched episodes in your series |
+| 🍿 **Continue Watching** | Resume interrupted movies/shows from exact position |
 
 ## Navigation
 
