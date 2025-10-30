@@ -162,17 +162,9 @@ nano ~/.config/jelly/config
 
 Large libraries take time to fetch (normal for 1000+ items)
 
-Internet speed affects load time
-
 Use **Search** for faster access to specific content
 
-### High CPU/Memory Usage
-
-Disable `media_preview=no` to reduce image fetching
-
-Close other applications
-
-Kill stuck mpv processes:
+### Kill stuck mpv processes:
 
 ```sh
 killall mpv
