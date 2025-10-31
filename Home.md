@@ -1,3 +1,3 @@
 - **[Configuration](Configuration)**
-- **[Guide](Guide)**
+- **[Usage](Usage)**
 - **[Troubleshooting](Troubleshooting)**
