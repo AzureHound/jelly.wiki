@@ -40,3 +40,33 @@ Replace with your actual Jellyfin server URL and API key.
 2. Go to **Dashboard** → **API Keys**
 3. Click **+**, add description, click **Generate**
 4. Copy the key into `api_key=`
+
+## MPV Config from Showcase
+
+```
+https://github.com/AzureHound/jelly.mpv
+```
+
+```
+ .
+├──  fonts
+│   ├──  fluent-system-icons.ttf
+│   └──  material-design-icons.ttf
+├── 󱁻 input.conf
+├──  mpv.conf
+├──  script-opts
+│   ├── 󱁻 modernz.conf
+│   ├── 󱁻 sponsorblock-minimal.conf
+│   ├── 󱁻 stats.conf
+│   └── 󱁻 thumbfast.conf
+├──  scripts
+│   ├──  modernz.lua
+│   └──  thumbfast.lua
+└──  shaders
+    ├──  adaptive-sharpen.glsl
+    ├──  filmgrain.hook
+    ├──  FSRCNNX_x2_8-0-4-1.glsl
+    ├──  KrigBilateral.glsl
+    ├──  SSimDownscaler.glsl
+    └──  SSimSuperRes.glsl
+```
