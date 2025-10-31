@@ -43,9 +43,8 @@ Replace with your actual Jellyfin server URL and API key.
 
 ## MPV Config from Showcase
 
-```
-https://github.com/AzureHound/jelly.mpv
-```
+**Repo link** - https://github.com/AzureHound/jelly.mpv
+
 
 ```
  .
